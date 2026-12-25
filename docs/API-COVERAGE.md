@@ -68,7 +68,7 @@ Coverage: 98.9 %
 
 ---
 
-## FarazSMS / IranPayamak
+## Faraz SMS
 
 **Source:** https://docs.farazsms.com/download/openapi.json (OpenAPI 3.0.1, 55 paths)
 

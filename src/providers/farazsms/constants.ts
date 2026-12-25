@@ -1,5 +1,5 @@
 /**
- * FarazSMS / IranPayamak constants.
+ * Faraz SMS constants.
  * Source: https://docs.farazsms.com/download/openapi.json — verified 2026-08-16.
  * Research log: docs/providers/farazsms.md
  */

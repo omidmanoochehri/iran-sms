@@ -417,6 +417,6 @@ No official Node.js SDK exists.
 - The official SDKs still target the **older** `api2` API and have not been updated for Edge. The Go SDK's own header comment still points at `http://docs.ippanel.com`. This is a real discrepancy between "official SDK" and "official documentation"; this package implements Edge as the default and exposes the legacy surface under `provider.legacy.*`.
 - Legacy endpoint names verified from `message.go` / `credit.go` of the Go SDK: `POST /sms/send/webservice/single`, `POST /sms/pattern/normal/send`, `POST /sms/pattern/normal/store`, `GET /sms/message/all?message_id=`, `GET /sms/message/show-recipient/message-id/{id}?page=&per_page=`, `GET /inbox?page=&per_page=`, `GET /sms/accounting/credit/show`. Legacy pattern send uses `{code, sender, recipient, variable{}}` — note `variable`, singular, versus Edge's `params`. Legacy plain send wraps metadata in `description: {summary, count_recipient}`.
 - Legacy auth header is `Apikey`, not `Authorization` — a genuine incompatibility between the two generations, so the two clients cannot share a transport configuration.
-- The relationship between IPPanel, FarazSMS and IranPayamak is analysed in `docs/provider-relations.md`.
+- The relationship between IPPanel and Faraz SMS is analysed in `docs/provider-relations.md`.
 
 **Last verified:** 2026-08-16

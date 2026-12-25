@@ -1,7 +1,7 @@
-# FarazSMS / IranPayamak
+# Faraz SMS
 
-**Provider:** FarazSMS (فراز اس ام اس) — also branded **IranPayamak** (ایران پیامک)
-**Official website:** https://farazsms.com and https://iranpayamak.com (same platform, see `docs/provider-relations.md`)
+**Provider:** Faraz SMS (فراز اس ام اس)
+**Official website:** https://farazsms.com
 **Documentation URL:** https://docs.farazsms.com
 **Machine-readable sources (official):**
 
@@ -10,7 +10,7 @@
 - LLM digests: https://docs.farazsms.com/llms.txt, https://docs.farazsms.com/llms-full.txt
 - Apidog rendering: https://api.farazsms.com
 
-**API base URL:** `https://api.iranpayamak.com` (the sole `servers` entry in the official OpenAPI document — note the base URL is the _IranPayamak_ host even for FarazSMS-branded accounts)
+**API base URL:** `https://api.iranpayamak.com` (the sole `servers` entry in the official OpenAPI document)
 
 **Current API version:** `ws/v1` (paths are prefixed `/ws/v1/…`, with three exceptions listed below)
 
@@ -344,6 +344,6 @@ Phonebooks with typed custom attributes (`date` | `number` | `string`). Contacts
 - `number_format` is declared `enum(en|fa)` on some operations and `enum(english|persian)` on others, while every official example sends `"english"`. This package accepts a friendly `'en' | 'fa' | 'english' | 'persian'` input and emits the long form (`english`/`persian`) that the examples use.
 - Default sender line documented in `llms.txt`: `90008361`.
 - Recipient format is the **Iranian local format** `09120000000` — explicitly _not_ `+98`. This differs from IPPanel (E.164) and is handled by a provider-specific formatter.
-- FarazSMS and IranPayamak serve byte-identical marketing sites and share one API host. Relationship analysed in `docs/provider-relations.md`.
+- Official website: https://farazsms.com. Documentation: https://docs.farazsms.com.
 
 **Last verified:** 2026-08-16

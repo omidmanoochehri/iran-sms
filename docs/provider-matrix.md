@@ -40,7 +40,7 @@ Legend: ✅ supported · — not supported / not documented
 | `afrasms` | AfraSMS | `payamak-panel` | rest | `national` | **must be supplied** | ⚠️ inferred |
 | `amoot` | AmootSMS | `amoot` | 1.0 | `national` | `https://portal.amootsms.com/rest` | ✅ yes |
 | `farapayamak` | FaraPayamak | `payamak-panel` | rest | `national` | `https://rest.payamak-panel.com` | ✅ yes |
-| `farazsms` | FarazSMS / IranPayamak | `farazsms` | ws-v1 | `national` | `https://api.iranpayamak.com` | ✅ yes |
+| `farazsms` | Faraz SMS | `farazsms` | ws-v1 | `national` | `https://api.iranpayamak.com` | ✅ yes |
 | `ganjesms` | GanjeSMS | `payamak-panel` | rest | `national` | **must be supplied** | ⚠️ inferred |
 | `icosms` | iCO SMS | `payamak-panel` | rest | `national` | **must be supplied** | ⚠️ inferred |
 | `ippanel` | IPPanel | `ippanel-edge` | edge-v1 | `e164` | `https://edge.ippanel.com/v1` | ✅ yes |
@@ -100,4 +100,4 @@ Legend: ✅ supported · — not supported / not documented
   package refuses to guess an endpoint; see
   [`provider-relations.md`](./provider-relations.md).
 
-**Last generated:** 2026-08-16
+**Last generated:** 2026-12-25

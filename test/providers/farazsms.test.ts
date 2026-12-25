@@ -1,5 +1,5 @@
 /**
- * FarazSMS / IranPayamak contract tests.
+ * Faraz SMS contract tests.
  * Reference: https://docs.farazsms.com/download/openapi.json
  */
 
@@ -27,7 +27,7 @@ describe('FarazSMS', () => {
       assert.equal(mock.last().headers['api-key'], 'faraz-key-abcdefghij');
     });
 
-    it('targets the IranPayamak host, which is the platform base for both brands', async () => {
+    it('targets the published Faraz SMS API host', async () => {
       const mock = mockFetch(ok(1));
       await provider(mock.fetch).send({ to: '09121234567', message: 'hi' });
       assert.match(mock.last().url, /^https:\/\/api\.iranpayamak\.com\//);

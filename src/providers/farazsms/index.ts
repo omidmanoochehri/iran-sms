@@ -1,6 +1,7 @@
 /**
- * FarazSMS / IranPayamak adapter.
+ * Faraz SMS adapter.
  *
+ * Official website: https://farazsms.com
  * Official documentation: https://docs.farazsms.com/
  * Authoritative source: the provider's own OpenAPI 3.0.1 document at
  * https://docs.farazsms.com/download/openapi.json (55 paths) — verified 2026-08-16.
@@ -8,8 +9,7 @@
  *
  * Notes that shaped this implementation:
  * - Auth is the `Api-Key` header (case-sensitive per the provider's own `llms.txt`).
- * - The base URL is `api.iranpayamak.com` even for FarazSMS-branded accounts; the two brands
- *   are one platform (docs/provider-relations.md).
+ * - The base URL is `https://api.iranpayamak.com`.
  * - Recipients use the **national** format `09121234567`, explicitly *not* `+98`.
  * - `status` is the success flag: `llms.txt` says "Check `status`, not just the HTTP code."
  * - Success responses name the third field `messages`, errors name it `message`. Both are read.

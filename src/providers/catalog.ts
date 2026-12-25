@@ -168,7 +168,7 @@ export const CATALOG: readonly CatalogEntry[] = [
   },
   {
     id: 'farazsms',
-    name: 'FarazSMS / IranPayamak',
+    name: 'Faraz SMS',
     aliases: ['iranpayamak', 'faraz', 'faraz-sms', 'iran-payamak'],
     platform: 'farazsms',
     apiVersion: 'ws-v1',

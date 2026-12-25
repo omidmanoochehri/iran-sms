@@ -9,28 +9,28 @@ Twenty providers, four first-party API implementations, three shared platform ad
 
 ## The list
 
-| id             | Name                   | Aliases                                             | Platform           | Research log                                                                          |
-| -------------- | ---------------------- | --------------------------------------------------- | ------------------ | ------------------------------------------------------------------------------------- |
-| `ippanel`      | IPPanel                | `ip-panel`, `ippanelcom`                            | `ippanel-edge`     | [ippanel.md](./providers/ippanel.md)                                                  |
-| `farazsms`     | FarazSMS / IranPayamak | `iranpayamak`, `faraz`, `faraz-sms`, `iran-payamak` | `farazsms`         | [farazsms.md](./providers/farazsms.md) · [iranpayamak.md](./providers/iranpayamak.md) |
-| `kavenegar`    | Kavenegar              | `kave`, `kavehnegar`                                | `kavenegar`        | [kavenegar.md](./providers/kavenegar.md)                                              |
-| `smsir`        | SMS.ir                 | `sms-ir`, `sms.ir`, `ippe`, `idehpardazan`          | `smsir`            | [smsir.md](./providers/smsir.md)                                                      |
-| `melipayamak`  | MeliPayamak            | `meli`, `meli-payamak`, `payamak-panel`             | `payamak-panel`    | [melipayamak.md](./providers/melipayamak.md)                                          |
-| `mediana`      | Mediana SMS            | `medianasms`, `mediana-sms`                         | `ippanel-rest-v1`  | [mediana.md](./providers/mediana.md)                                                  |
-| `amoot`        | AmootSMS               | `amootsms`, `amoot-sms`, `amootsoft`                | `amoot`            | [amoot.md](./providers/amoot.md)                                                      |
-| `mizbansms`    | Mizban SMS             | `mizban`, `mizban-sms`                              | `mizban`           | [mizbansms.md](./providers/mizbansms.md)                                              |
-| `farapayamak`  | FaraPayamak            | `fara-payamak`, `fara`                              | `payamak-panel`    | [farapayamak.md](./providers/farapayamak.md)                                          |
-| `shahvarpayam` | ShahvarPayam           | `shahvar`, `shahvar-payam`                          | `payamak-panel`    | [shahvarpayam.md](./providers/shahvarpayam.md)                                        |
-| `tabansms`     | Taban SMS              | `taban`, `taban-sms`                                | `ippanel-rest-v1`  | [tabansms.md](./providers/tabansms.md)                                                |
-| `smsaram`      | SMS Aram               | `sms-aram`, `aram`                                  | `ippanel-rest-v1`  | [smsaram.md](./providers/smsaram.md)                                                  |
-| `yekpayamak`   | YekPayamak             | `yek`, `yek-payamak`                                | `ippanel-rest-v1`  | [yekpayamak.md](./providers/yekpayamak.md)                                            |
-| `radinpayamak` | Radin Payamak          | `radin`, `radin-payamak`                            | `payamak-panel` ⚠️ | [radinpayamak.md](./providers/radinpayamak.md)                                        |
-| `saharsms`     | Sahar SMS              | `sahar`, `sahar-sms`                                | `payamak-panel` ⚠️ | [saharsms.md](./providers/saharsms.md)                                                |
-| `icosms`       | iCO SMS                | `ico`, `ico-sms`                                    | `payamak-panel` ⚠️ | [icosms.md](./providers/icosms.md)                                                    |
-| `takiran`      | TakIran                | `tak`, `tak-iran`                                   | `payamak-panel` ⚠️ | [takiran.md](./providers/takiran.md)                                                  |
-| `pishgamsms`   | Pishgam SMS            | `pishgam`, `pishgam-sms`, `pishgamrayan`            | `payamak-panel` ⚠️ | [pishgamsms.md](./providers/pishgamsms.md)                                            |
-| `afrasms`      | AfraSMS                | `afra`, `afra-sms`                                  | `payamak-panel` ⚠️ | [afrasms.md](./providers/afrasms.md)                                                  |
-| `ganjesms`     | GanjeSMS               | `ganje`, `ganj`, `ganje-sms`                        | `payamak-panel` ⚠️ | [ganjesms.md](./providers/ganjesms.md)                                                |
+| id             | Name          | Aliases                                             | Platform           | Research log                                                                          |
+| -------------- | ------------- | --------------------------------------------------- | ------------------ | ------------------------------------------------------------------------------------- |
+| `ippanel`      | IPPanel       | `ip-panel`, `ippanelcom`                            | `ippanel-edge`     | [ippanel.md](./providers/ippanel.md)                                                  |
+| `farazsms`     | Faraz SMS     | `iranpayamak`, `faraz`, `faraz-sms`, `iran-payamak` | `farazsms`         | [farazsms.md](./providers/farazsms.md) · [iranpayamak.md](./providers/iranpayamak.md) |
+| `kavenegar`    | Kavenegar     | `kave`, `kavehnegar`                                | `kavenegar`        | [kavenegar.md](./providers/kavenegar.md)                                              |
+| `smsir`        | SMS.ir        | `sms-ir`, `sms.ir`, `ippe`, `idehpardazan`          | `smsir`            | [smsir.md](./providers/smsir.md)                                                      |
+| `melipayamak`  | MeliPayamak   | `meli`, `meli-payamak`, `payamak-panel`             | `payamak-panel`    | [melipayamak.md](./providers/melipayamak.md)                                          |
+| `mediana`      | Mediana SMS   | `medianasms`, `mediana-sms`                         | `ippanel-rest-v1`  | [mediana.md](./providers/mediana.md)                                                  |
+| `amoot`        | AmootSMS      | `amootsms`, `amoot-sms`, `amootsoft`                | `amoot`            | [amoot.md](./providers/amoot.md)                                                      |
+| `mizbansms`    | Mizban SMS    | `mizban`, `mizban-sms`                              | `mizban`           | [mizbansms.md](./providers/mizbansms.md)                                              |
+| `farapayamak`  | FaraPayamak   | `fara-payamak`, `fara`                              | `payamak-panel`    | [farapayamak.md](./providers/farapayamak.md)                                          |
+| `shahvarpayam` | ShahvarPayam  | `shahvar`, `shahvar-payam`                          | `payamak-panel`    | [shahvarpayam.md](./providers/shahvarpayam.md)                                        |
+| `tabansms`     | Taban SMS     | `taban`, `taban-sms`                                | `ippanel-rest-v1`  | [tabansms.md](./providers/tabansms.md)                                                |
+| `smsaram`      | SMS Aram      | `sms-aram`, `aram`                                  | `ippanel-rest-v1`  | [smsaram.md](./providers/smsaram.md)                                                  |
+| `yekpayamak`   | YekPayamak    | `yek`, `yek-payamak`                                | `ippanel-rest-v1`  | [yekpayamak.md](./providers/yekpayamak.md)                                            |
+| `radinpayamak` | Radin Payamak | `radin`, `radin-payamak`                            | `payamak-panel` ⚠️ | [radinpayamak.md](./providers/radinpayamak.md)                                        |
+| `saharsms`     | Sahar SMS     | `sahar`, `sahar-sms`                                | `payamak-panel` ⚠️ | [saharsms.md](./providers/saharsms.md)                                                |
+| `icosms`       | iCO SMS       | `ico`, `ico-sms`                                    | `payamak-panel` ⚠️ | [icosms.md](./providers/icosms.md)                                                    |
+| `takiran`      | TakIran       | `tak`, `tak-iran`                                   | `payamak-panel` ⚠️ | [takiran.md](./providers/takiran.md)                                                  |
+| `pishgamsms`   | Pishgam SMS   | `pishgam`, `pishgam-sms`, `pishgamrayan`            | `payamak-panel` ⚠️ | [pishgamsms.md](./providers/pishgamsms.md)                                            |
+| `afrasms`      | AfraSMS       | `afra`, `afra-sms`                                  | `payamak-panel` ⚠️ | [afrasms.md](./providers/afrasms.md)                                                  |
+| `ganjesms`     | GanjeSMS      | `ganje`, `ganj`, `ganje-sms`                        | `payamak-panel` ⚠️ | [ganjesms.md](./providers/ganjesms.md)                                                |
 
 ⚠️ = platform mapping inferred, not confirmed. These require `request.baseUrl`.
 
@@ -47,7 +47,7 @@ The broadest surface in the package: 89 documented operations including demograp
 by province/county/city, postal code and job category, voice OTP, drafts, a reseller suite and
 a ticket system. E.164 recipients. UTC scheduling.
 
-### `farazsms` — FarazSMS / IranPayamak
+### `farazsms` — Faraz SMS
 
 The only provider that publishes a **complete OpenAPI document**. Unique feature: LBS
 campaigns that target people physically inside a lat/long radius during a time window,

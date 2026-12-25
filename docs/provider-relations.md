@@ -29,17 +29,18 @@ A third-party list on its own is treated as a _lead_, never as proof.
 
 ## Confirmed relationships
 
-### FarazSMS ↔ IranPayamak — one platform, two brands
+### Faraz SMS
 
-|                     |                                                                                                                                                                                                                                    |
-| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Relationship**    | Same platform, same API host, different branding                                                                                                                                                                                   |
-| **Evidence**        | **C.** The official documentation at `docs.farazsms.com` titles itself _"فراز اس ام اس (ایران پیامک)"_ and its OpenAPI document declares a single server: `https://api.iranpayamak.com`. Both marketing sites serve the same page. |
-| **In this package** | One adapter (`farazsms`), with `iranpayamak` as an alias. There is no separate implementation because there is no separate API.                                                                                                    |
+|                     |                                                                                                                      |
+| ------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| **Official site**   | https://farazsms.com                                                                                                 |
+| **Documentation**   | https://docs.farazsms.com                                                                                            |
+| **Evidence**        | **C.** The official OpenAPI document at `docs.farazsms.com` declares a single server: `https://api.iranpayamak.com`. |
+| **In this package** | One adapter (`farazsms`), with `iranpayamak` retained as an alias so existing configuration keeps working.           |
 
-> This is **not** an IPPanel relationship. Older FarazSMS integrations (and several
+> This is **not** an IPPanel relationship. Older Faraz SMS integrations (and several
 > third-party WordPress plugins still in circulation) target IPPanel-style endpoints, and
-> that history is why the two are often conflated. The current, documented FarazSMS API is
+> that history is why the two are often conflated. The current, documented Faraz SMS API is
 > its own `ws/v1` surface with an `Api-Key` header — unrelated to IPPanel's Edge API.
 
 ### Mediana → IPPanel `rest/v1`

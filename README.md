@@ -65,28 +65,28 @@ API is still there under `sms.provider`.
 
 ## Providers
 
-| Provider                                               | Send | Pattern | Bulk | Schedule | Reports | Inbox | Native API |
-| ------------------------------------------------------ | :--: | :-----: | :--: | :------: | :-----: | :---: | :--------: |
-| [IPPanel](./docs/providers/ippanel.md)                 |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   | ✅ 88 ops  |
-| [FarazSMS / IranPayamak](./docs/providers/farazsms.md) |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   | ✅ 55 ops  |
-| [Kavenegar](./docs/providers/kavenegar.md)             |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   | ✅ 32 ops  |
-| [SMS.ir](./docs/providers/smsir.md)                    |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   | ✅ 16 ops  |
-| [MeliPayamak](./docs/providers/melipayamak.md)         |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   | ✅ 21 ops  |
-| [Mediana](./docs/providers/mediana.md)                 |  ✅  |   ✅    |  ✅  |    —     |   ✅    |  ✅   |  ✅ 7 ops  |
-| [AmootSMS](./docs/providers/amoot.md)                  |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   | ✅ 50 ops  |
-| [Mizban SMS](./docs/providers/mizbansms.md)            |  ✅  |    —    |  ✅  |    ✅    |   ✅    |  ✅   | ✅ 226 ops |
-| [FaraPayamak](./docs/providers/farapayamak.md)         |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   |     ✅     |
-| [ShahvarPayam](./docs/providers/shahvarpayam.md)       |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   |     ✅     |
-| [Taban SMS](./docs/providers/tabansms.md)              |  ✅  |   ✅    |  ✅  |    —     |   ✅    |  ✅   |     ✅     |
-| [SMS Aram](./docs/providers/smsaram.md)                |  ✅  |   ✅    |  ✅  |    —     |   ✅    |  ✅   |     ✅     |
-| [YekPayamak](./docs/providers/yekpayamak.md)           |  ✅  |   ✅    |  ✅  |    —     |   ✅    |  ✅   |     ✅     |
-| [Radin Payamak](./docs/providers/radinpayamak.md) ⚠️   |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   |     ✅     |
-| [Sahar SMS](./docs/providers/saharsms.md) ⚠️           |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   |     ✅     |
-| [iCO SMS](./docs/providers/icosms.md) ⚠️               |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   |     ✅     |
-| [TakIran](./docs/providers/takiran.md) ⚠️              |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   |     ✅     |
-| [Pishgam SMS](./docs/providers/pishgamsms.md) ⚠️       |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   |     ✅     |
-| [AfraSMS](./docs/providers/afrasms.md) ⚠️              |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   |     ✅     |
-| [GanjeSMS](./docs/providers/ganjesms.md) ⚠️            |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   |     ✅     |
+| Provider                                             | Send | Pattern | Bulk | Schedule | Reports | Inbox | Native API |
+| ---------------------------------------------------- | :--: | :-----: | :--: | :------: | :-----: | :---: | :--------: |
+| [IPPanel](./docs/providers/ippanel.md)               |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   | ✅ 88 ops  |
+| [Faraz SMS](./docs/providers/farazsms.md)            |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   | ✅ 55 ops  |
+| [Kavenegar](./docs/providers/kavenegar.md)           |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   | ✅ 32 ops  |
+| [SMS.ir](./docs/providers/smsir.md)                  |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   | ✅ 16 ops  |
+| [MeliPayamak](./docs/providers/melipayamak.md)       |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   | ✅ 21 ops  |
+| [Mediana](./docs/providers/mediana.md)               |  ✅  |   ✅    |  ✅  |    —     |   ✅    |  ✅   |  ✅ 7 ops  |
+| [AmootSMS](./docs/providers/amoot.md)                |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   | ✅ 50 ops  |
+| [Mizban SMS](./docs/providers/mizbansms.md)          |  ✅  |    —    |  ✅  |    ✅    |   ✅    |  ✅   | ✅ 226 ops |
+| [FaraPayamak](./docs/providers/farapayamak.md)       |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   |     ✅     |
+| [ShahvarPayam](./docs/providers/shahvarpayam.md)     |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   |     ✅     |
+| [Taban SMS](./docs/providers/tabansms.md)            |  ✅  |   ✅    |  ✅  |    —     |   ✅    |  ✅   |     ✅     |
+| [SMS Aram](./docs/providers/smsaram.md)              |  ✅  |   ✅    |  ✅  |    —     |   ✅    |  ✅   |     ✅     |
+| [YekPayamak](./docs/providers/yekpayamak.md)         |  ✅  |   ✅    |  ✅  |    —     |   ✅    |  ✅   |     ✅     |
+| [Radin Payamak](./docs/providers/radinpayamak.md) ⚠️ |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   |     ✅     |
+| [Sahar SMS](./docs/providers/saharsms.md) ⚠️         |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   |     ✅     |
+| [iCO SMS](./docs/providers/icosms.md) ⚠️             |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   |     ✅     |
+| [TakIran](./docs/providers/takiran.md) ⚠️            |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   |     ✅     |
+| [Pishgam SMS](./docs/providers/pishgamsms.md) ⚠️     |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   |     ✅     |
+| [AfraSMS](./docs/providers/afrasms.md) ⚠️            |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   |     ✅     |
+| [GanjeSMS](./docs/providers/ganjesms.md) ⚠️          |  ✅  |   ✅    |  ✅  |    ✅    |   ✅    |  ✅   |     ✅     |
 
 ⚠️ Runs a known platform, but the mapping is **inferred, not confirmed** — these require an
 explicit `request.baseUrl` and will not start without one. This package does not guess where

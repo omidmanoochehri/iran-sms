@@ -1,5 +1,5 @@
 /**
- * FarazSMS / IranPayamak — reads only, nothing is sent.
+ * Faraz SMS — reads only, nothing is sent.
  *
  *   node --env-file=.env examples/farazsms.mjs
  *
